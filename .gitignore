@@ -1,0 +1,6 @@
+﻿*.pdsbak
+*.workspace
+*.log
+*.rar
+.DS_Store
+Thumbs.db
